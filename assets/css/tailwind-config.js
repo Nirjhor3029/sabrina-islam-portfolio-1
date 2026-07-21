@@ -52,6 +52,17 @@ tailwind.config = {
         "tertiary-container": "rgb(var(--color-tertiary-container-rgb) / <alpha-value>)",
         "on-surface-variant": "rgb(var(--color-on-surface-variant-rgb) / <alpha-value>)"
       },
+      "fontSize": {
+        "display-xl": ["64px", { "lineHeight": "1.1", "fontWeight": "700" }],
+        "display-xl-mobile": ["40px", { "lineHeight": "1.1", "fontWeight": "700" }],
+        "display-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+        "display-sm": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
+        "headline-md": ["24px", { "lineHeight": "1.3" }],
+        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+        "body-lg": ["18px", { "lineHeight": "1.6" }],
+        "body-md": ["16px", { "lineHeight": "1.5" }],
+        "label-mono": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.1em" }]
+      },
       "spacing": {
         "stack-lg": "64px",
         "gutter": "32px",
