@@ -1,0 +1,75 @@
+var tailwind = tailwind || {};
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface-container-high": "#282a2e",
+        "background": "#111417",
+        "inverse-surface": "#e1e2e7",
+        "tertiary": "#fabc4e",
+        "surface-tint": "#ddb7ff",
+        "on-secondary-fixed-variant": "#004c6e",
+        "inverse-primary": "#842bd2",
+        "primary-fixed-dim": "#ddb7ff",
+        "on-error": "#690005",
+        "surface-container-low": "#191c1f",
+        "error-container": "#93000a",
+        "on-surface": "#e1e2e7",
+        "primary-fixed": "#f0dbff",
+        "error": "#ffb4ab",
+        "inverse-on-surface": "#2e3134",
+        "on-tertiary-container": "#3a2600",
+        "surface-bright": "#37393d",
+        "surface": "#111417",
+        "surface-dim": "#111417",
+        "tertiary-fixed": "#ffdead",
+        "on-tertiary": "#432c00",
+        "on-tertiary-fixed": "#281900",
+        "surface-container-highest": "#323539",
+        "outline-variant": "#4d4354",
+        "on-error-container": "#ffdad6",
+        "secondary": "#89ceff",
+        "surface-container": "#1d2023",
+        "secondary-container": "#00a2e6",
+        "on-secondary-fixed": "#001e2f",
+        "on-secondary-container": "#00344e",
+        "on-primary-fixed": "#2c0051",
+        "surface-variant": "#323539",
+        "on-primary-container": "#400071",
+        "on-background": "#e1e2e7",
+        "on-secondary": "#00344d",
+        "tertiary-fixed-dim": "#fabc4e",
+        "secondary-fixed-dim": "#89ceff",
+        "on-primary": "#490080",
+        "outline": "#988d9f",
+        "surface-container-lowest": "#0c0e12",
+        "primary-container": "#b76dff",
+        "on-primary-fixed-variant": "#6900b3",
+        "secondary-fixed": "#c9e6ff",
+        "on-tertiary-fixed-variant": "#604100",
+        "primary": "#ddb7ff",
+        "tertiary-container": "#bd871a",
+        "on-surface-variant": "#cfc2d6"
+      },
+      "spacing": {
+        "stack-lg": "64px",
+        "gutter": "32px",
+        "section-padding-desktop": "120px",
+        "stack-sm": "16px",
+        "container-max": "1280px",
+        "unit": "4px",
+        "stack-md": "32px",
+        "section-padding-mobile": "64px"
+      },
+      "fontFamily": {
+        "body-lg": ["Inter"],
+        "headline-md": ["Space Grotesk"],
+        "headline-lg": ["Space Grotesk"],
+        "label-mono": ["Geist Mono"],
+        "display-xl": ["Space Grotesk"],
+        "display-lg": ["Space Grotesk"]
+      }
+    }
+  }
+}

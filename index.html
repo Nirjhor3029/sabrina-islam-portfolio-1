@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Sabrina Islam | Software Engineer Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
+  <link href="assets/css/style.css" rel="stylesheet"/>
+
+  <!-- Tailwind CDN (must load before config to create tailwind global) -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Tailwind Config -->
+  <script src="assets/css/tailwind-config.js"></script>
+</head>
+<body class="dark">
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="flex flex-col items-center">
+      <div class="w-32 h-32">
+        <svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" fill="none" r="45" stroke="#A855F7" stroke-dasharray="283" stroke-dashoffset="283" stroke-width="2">
+            <animate attributename="stroke-dashoffset" dur="2s" fill="freeze" from="283" to="0"/>
+          </circle>
+          <text fill="#A855F7" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="50" y="55">
+            SI
+            <animate attributename="opacity" begin="1s" dur="1s" fill="freeze" from="0" to="1"/>
+          </text>
+        </svg>
+      </div>
+      <p class="mt-4 font-label-mono text-primary tracking-widest uppercase">Initializing</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-lg border-b border-outline-variant/20 shadow-xl shadow-primary/5 h-20 transition-all duration-300">
+    <div class="flex justify-between items-center h-full px-gutter max-w-container-max mx-auto">
+      <div class="flex items-center gap-3 scale-105 active:scale-95 transition-transform cursor-pointer">
+        <img alt="Sabrina Islam Logo" class="h-10 w-10" src="assets/images/logo.png"/>
+        <span class="text-body-lg font-headline-lg tracking-tighter text-on-surface dark:text-on-surface">Sabrina Islam</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-mono text-label-mono" href="#about">About</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-mono text-label-mono" href="#skills">Skills</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-mono text-label-mono" href="#experience">Experience</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-mono text-label-mono" href="#projects">Projects</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-mono text-label-mono" href="#contact">Contact</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button class="p-2 rounded-full hover:bg-surface-container/50 transition-all text-on-surface">
+          <span class="material-symbols-outlined">dark_mode</span>
+        </button>
+        <a class="btn-glow px-6 py-2 rounded-full font-label-mono text-label-mono text-on-primary font-bold" href="#">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="relative">
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 w-full h-full opacity-40" id="threejs-container"></div>
+      <div class="relative z-10 text-center px-gutter max-w-4xl mx-auto" data-aos="fade-up">
+        <div class="inline-block px-4 py-1 mb-6 rounded-full glass-card text-primary font-label-mono text-label-mono">
+          AVAILABLE FOR HIRE
+        </div>
+        <h1 class="font-display-xl text-display-xl-mobile md:text-display-xl text-on-surface mb-4 leading-tight">
+          Hi, I'm <span class="text-primary italic">Sabrina</span>
+        </h1>
+        <div class="h-12 mb-8">
+          <span class="font-headline-md text-headline-md text-on-surface-variant" id="typed-roles"></span>
+        </div>
+        <p class="font-body-lg text-body-lg text-on-surface-variant/80 mb-10 max-w-2xl mx-auto">
+          Crafting digital experiences through elegant code and creative problem solving. Specialized in architecting scalable modern applications.
+        </p>
+        <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+          <a class="btn-glow px-10 py-4 rounded-xl font-headline-md text-on-primary text-xl flex items-center gap-2" href="#contact">
+            Hire Me
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+          <a class="glass-card px-10 py-4 rounded-xl font-headline-md text-on-surface text-xl hover:bg-surface-container transition-colors" href="#">
+            Download CV
+          </a>
+        </div>
+        <div class="mt-12 flex justify-center gap-6 text-on-surface-variant">
+          <a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-3xl">code</span></a>
+          <a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-3xl">terminal</span></a>
+          <a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined text-3xl">alternate_email</span></a>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 scroll-indicator">
+        <span class="material-symbols-outlined text-primary text-4xl">expand_more</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-section-padding-desktop px-gutter max-w-container-max mx-auto overflow-hidden" id="about">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+        <div class="relative" data-aos="fade-right">
+          <div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full"></div>
+          <div class="relative w-full aspect-square max-w-md mx-auto overflow-hidden blob-animate border-4 border-primary/30">
+            <img class="w-full h-full object-cover" alt="Sabrina Islam Headshot" src="assets/images/headshot.jpg"/>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <h2 class="font-display-lg text-display-lg text-primary mb-6">About Me</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+            I am a passionate software engineer with 5+ years of experience in building digital products that matter. My journey began with a curiosity for how things work under the hood, which evolved into a professional career of architecting complex systems.
+          </p>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+            I believe in the power of clean code and the importance of user-centric design. Whether it's a high-performance backend or a fluid frontend experience, I strive for excellence in every line of code.
+          </p>
+          <div class="grid grid-cols-2 gap-6">
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <span class="block font-display-xl text-4xl text-primary mb-1">5+</span>
+              <span class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">Years Exp</span>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <span class="block font-display-xl text-4xl text-primary mb-1">50+</span>
+              <span class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">Projects</span>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <span class="block font-display-xl text-4xl text-primary mb-1">100+</span>
+              <span class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">Happy Clients</span>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <span class="block font-display-xl text-4xl text-primary mb-1">5k+</span>
+              <span class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">Coffee Cups</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-section-padding-desktop bg-surface-container-lowest/50" id="skills">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <h2 class="font-display-lg text-display-lg text-on-surface mb-4">Technical <span class="text-primary">Arsenal</span></h2>
+          <p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">The tools and technologies I use to bring ideas to life.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md">
+          <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-center gap-4 mb-8">
+              <div class="p-3 bg-primary/10 rounded-xl">
+                <span class="material-symbols-outlined text-primary">layers</span>
+              </div>
+              <h3 class="font-headline-md text-on-surface">Frontend</h3>
+            </div>
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">React / Next.js</span>
+                  <span class="text-primary">95%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 95%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">TypeScript</span>
+                  <span class="text-primary">90%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 90%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">Tailwind CSS</span>
+                  <span class="text-primary">98%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 98%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+            <div class="flex items-center gap-4 mb-8">
+              <div class="p-3 bg-primary/10 rounded-xl">
+                <span class="material-symbols-outlined text-primary">database</span>
+              </div>
+              <h3 class="font-headline-md text-on-surface">Backend</h3>
+            </div>
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">Node.js / Go</span>
+                  <span class="text-primary">88%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 88%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">PostgreSQL</span>
+                  <span class="text-primary">85%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 85%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">GraphQL</span>
+                  <span class="text-primary">82%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 82%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+            <div class="flex items-center gap-4 mb-8">
+              <div class="p-3 bg-primary/10 rounded-xl">
+                <span class="material-symbols-outlined text-primary">cloud</span>
+              </div>
+              <h3 class="font-headline-md text-on-surface">Tools</h3>
+            </div>
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">AWS / Docker</span>
+                  <span class="text-primary">80%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 80%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">Git / CI/CD</span>
+                  <span class="text-primary">95%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 95%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2">
+                  <span class="font-label-mono text-on-surface">Terraform</span>
+                  <span class="text-primary">75%</span>
+                </div>
+                <div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+                  <div class="h-full bg-primary" style="width: 75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="py-section-padding-desktop max-w-container-max mx-auto px-gutter" id="experience">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="font-display-lg text-display-lg text-on-surface mb-4">Work <span class="text-primary">History</span></h2>
+      </div>
+      <div class="relative">
+        <div class="absolute left-1/2 -translate-x-1/2 h-full w-0.5 timeline-line hidden md:block"></div>
+        <div class="space-y-16">
+          <div class="relative flex flex-col md:flex-row items-center md:justify-between group" data-aos="fade-right">
+            <div class="md:w-[45%] glass-card p-8 rounded-3xl relative overflow-hidden">
+              <div class="absolute top-0 right-0 p-4 font-label-mono text-primary/40 text-xs">2021 — PRESENT</div>
+              <h3 class="font-headline-md text-primary mb-2">Senior Engineer</h3>
+              <p class="font-body-md text-on-surface mb-4 font-semibold">TechCorp Solutions</p>
+              <ul class="space-y-2 text-on-surface-variant list-disc pl-4 text-sm leading-relaxed">
+                <li>Leading a team of 8 frontend developers to build a modular design system.</li>
+                <li>Reduced cloud infrastructure costs by 30% through container optimization.</li>
+                <li>Implemented core microservices using Go and gRPC.</li>
+              </ul>
+            </div>
+            <div class="absolute left-1/2 -translate-x-1/2 w-6 h-6 bg-background border-4 border-primary rounded-full hidden md:flex items-center justify-center z-10">
+              <div class="w-2 h-2 bg-primary rounded-full ping-node"></div>
+            </div>
+            <div class="md:w-[45%]"></div>
+          </div>
+          <div class="relative flex flex-col md:flex-row-reverse items-center md:justify-between group" data-aos="fade-left">
+            <div class="md:w-[45%] glass-card p-8 rounded-3xl relative overflow-hidden">
+              <div class="absolute top-0 right-0 p-4 font-label-mono text-primary/40 text-xs">2018 — 2021</div>
+              <h3 class="font-headline-md text-primary mb-2">Full Stack Developer</h3>
+              <p class="font-body-md text-on-surface mb-4 font-semibold">WebFlow Agencies</p>
+              <ul class="space-y-2 text-on-surface-variant list-disc pl-4 text-sm leading-relaxed">
+                <li>Developed custom CMS solutions for high-traffic media websites.</li>
+                <li>Optimized frontend performance reaching 99+ Lighthouse scores.</li>
+                <li>Collaborated with design teams to translate Figma to React.</li>
+              </ul>
+            </div>
+            <div class="absolute left-1/2 -translate-x-1/2 w-6 h-6 bg-background border-4 border-primary/50 rounded-full hidden md:flex items-center justify-center z-10"></div>
+            <div class="md:w-[45%]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="py-section-padding-desktop bg-surface-container-lowest/50" id="projects">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12" data-aos="fade-up">
+          <div>
+            <h2 class="font-display-lg text-display-lg text-on-surface mb-4">Featured <span class="text-primary">Work</span></h2>
+            <p class="font-body-lg text-on-surface-variant max-w-xl">A selection of recent projects that showcase technical depth and creative solutions.</p>
+          </div>
+          <div class="mt-8 md:mt-0 flex flex-wrap gap-4 font-label-mono text-label-mono">
+            <button class="px-6 py-2 rounded-full bg-primary text-on-primary">All</button>
+            <button class="px-6 py-2 rounded-full glass-card hover:text-primary">Web App</button>
+            <button class="px-6 py-2 rounded-full glass-card hover:text-primary">SaaS</button>
+            <button class="px-6 py-2 rounded-full glass-card hover:text-primary">Mobile</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="group glass-card rounded-3xl overflow-hidden" data-aos="zoom-in">
+            <div class="relative overflow-hidden aspect-[4/3]">
+              <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="CloudPulse Analytics Dashboard" src="assets/images/project-1.jpg"/>
+              <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+                <a class="p-4 bg-surface rounded-full text-primary scale-0 group-hover:scale-100 transition-transform delay-100" href="#">
+                  <span class="material-symbols-outlined text-3xl">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="flex gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-label-mono uppercase tracking-widest">SaaS</span>
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-label-mono uppercase tracking-widest">Next.js</span>
+              </div>
+              <h3 class="font-headline-md text-on-surface mb-2">CloudPulse Analytics</h3>
+              <p class="text-on-surface-variant text-sm line-clamp-2">Real-time infrastructure monitoring platform with AI-driven insights.</p>
+            </div>
+          </div>
+          <div class="group glass-card rounded-3xl overflow-hidden" data-aos="zoom-in" data-aos-delay="100">
+            <div class="relative overflow-hidden aspect-[4/3]">
+              <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="ZenFlow Health App" src="assets/images/project-2.jpg"/>
+              <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+                <a class="p-4 bg-surface rounded-full text-primary scale-0 group-hover:scale-100 transition-transform delay-100" href="#">
+                  <span class="material-symbols-outlined text-3xl">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="flex gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-label-mono uppercase tracking-widest">Mobile</span>
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-label-mono uppercase tracking-widest">React Native</span>
+              </div>
+              <h3 class="font-headline-md text-on-surface mb-2">ZenFlow Health</h3>
+              <p class="text-on-surface-variant text-sm line-clamp-2">Mental wellness app featuring biometric tracking and meditative soundscapes.</p>
+            </div>
+          </div>
+          <div class="group glass-card rounded-3xl overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+            <div class="relative overflow-hidden aspect-[4/3]">
+              <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Nexus Exchange Platform" src="assets/images/project-3.jpg"/>
+              <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+                <a class="p-4 bg-surface rounded-full text-primary scale-0 group-hover:scale-100 transition-transform delay-100" href="#">
+                  <span class="material-symbols-outlined text-3xl">open_in_new</span>
+                </a>
+              </div>
+            </div>
+            <div class="p-8">
+              <div class="flex gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-label-mono uppercase tracking-widest">Web App</span>
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-label-mono uppercase tracking-widest">TypeScript</span>
+              </div>
+              <h3 class="font-headline-md text-on-surface mb-2">Nexus Exchange</h3>
+              <p class="text-on-surface-variant text-sm line-clamp-2">Decentralized asset trading platform with low-latency order matching.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="py-section-padding-desktop max-w-container-max mx-auto px-gutter">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+        <div data-aos="fade-up">
+          <h2 class="font-display-lg text-display-lg text-on-surface mb-8">Education</h2>
+          <div class="glass-card p-8 rounded-3xl mb-6">
+            <div class="flex justify-between items-start mb-4">
+              <h3 class="font-headline-md text-primary">B.S. in Computer Science</h3>
+              <span class="font-label-mono text-label-mono text-on-surface-variant">2014 — 2018</span>
+            </div>
+            <p class="font-body-md text-on-surface font-semibold mb-2">Global Tech University</p>
+            <p class="text-on-surface-variant text-sm">Graduated with Honors. Specialized in Distributed Systems and Human-Computer Interaction.</p>
+          </div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="100">
+          <h2 class="font-display-lg text-display-lg text-on-surface mb-8">Certifications</h2>
+          <div class="space-y-4">
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-6">
+              <div class="w-16 h-16 bg-surface-container rounded-xl flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary text-3xl">verified</span>
+              </div>
+              <div>
+                <h4 class="font-headline-md text-on-surface text-lg">AWS Solutions Architect</h4>
+                <p class="text-on-surface-variant text-sm">Amazon Web Services</p>
+              </div>
+            </div>
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-6">
+              <div class="w-16 h-16 bg-surface-container rounded-xl flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary text-3xl">verified</span>
+              </div>
+              <div>
+                <h4 class="font-headline-md text-on-surface text-lg">Professional React Dev</h4>
+                <p class="text-on-surface-variant text-sm">Meta Engineering</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-section-padding-desktop bg-primary/5">
+      <div class="max-w-container-max mx-auto px-gutter text-center mb-12">
+        <h2 class="font-display-lg text-display-lg text-on-surface" data-aos="fade-up">Trusted by <span class="text-primary">Visionaries</span></h2>
+      </div>
+      <div class="flex overflow-x-auto gap-8 pb-12 px-gutter no-scrollbar snap-x">
+        <div class="min-w-[320px] md:min-w-[450px] glass-card p-10 rounded-3xl snap-center" data-aos="fade-left">
+          <span class="material-symbols-outlined text-primary text-5xl mb-6">format_quote</span>
+          <p class="font-body-lg text-on-surface mb-8 italic leading-relaxed">
+            "Sabrina is one of the most talented engineers I've worked with. Her ability to solve complex architectural challenges while maintaining pixel-perfect UI is truly rare."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-surface-variant"></div>
+            <div class="text-left">
+              <h4 class="font-headline-md text-lg text-on-surface">Alex Rivera</h4>
+              <p class="text-on-surface-variant text-xs uppercase tracking-widest font-label-mono">CTO, CloudScale</p>
+            </div>
+          </div>
+        </div>
+        <div class="min-w-[320px] md:min-w-[450px] glass-card p-10 rounded-3xl snap-center" data-aos="fade-left" data-aos-delay="100">
+          <span class="material-symbols-outlined text-primary text-5xl mb-6">format_quote</span>
+          <p class="font-body-lg text-on-surface mb-8 italic leading-relaxed">
+            "The transformation of our digital product under Sabrina's lead was remarkable. Efficiency increased by 40% and our users love the new experience."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-surface-variant"></div>
+            <div class="text-left">
+              <h4 class="font-headline-md text-lg text-on-surface">Sarah Chen</h4>
+              <p class="text-on-surface-variant text-xs uppercase tracking-widest font-label-mono">Founder, ZenFlow</p>
+            </div>
+          </div>
+        </div>
+        <div class="min-w-[320px] md:min-w-[450px] glass-card p-10 rounded-3xl snap-center" data-aos="fade-left" data-aos-delay="200">
+          <span class="material-symbols-outlined text-primary text-5xl mb-6">format_quote</span>
+          <p class="font-body-lg text-on-surface mb-8 italic leading-relaxed">
+            "Exceptional communication and even better execution. She doesn't just write code; she builds businesses."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-surface-variant"></div>
+            <div class="text-left">
+              <h4 class="font-headline-md text-lg text-on-surface">Marcus Thorne</h4>
+              <p class="text-on-surface-variant text-xs uppercase tracking-widest font-label-mono">Product Manager, Nexus</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Teaser -->
+    <section class="py-section-padding-desktop max-w-container-max mx-auto px-gutter" id="blog">
+      <div class="flex items-end justify-between mb-12" data-aos="fade-up">
+        <div>
+          <h2 class="font-display-lg text-display-lg text-on-surface mb-4">Latest <span class="text-primary">Insights</span></h2>
+        </div>
+        <a class="text-primary font-label-mono flex items-center gap-2 hover:underline" href="#">
+          View All Posts
+          <span class="material-symbols-outlined">arrow_outward</span>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="glass-card rounded-3xl overflow-hidden group" data-aos="fade-up">
+          <div class="relative h-48 overflow-hidden">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform" alt="Microservices Architecture" src="assets/images/blog-1.jpg"/>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] font-label-mono text-primary uppercase mb-2 block">Architecture</span>
+            <h3 class="font-headline-md text-on-surface text-xl mb-4 group-hover:text-primary transition-colors">Scaling Microservices in 2024</h3>
+            <a class="text-on-surface-variant text-sm flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="#">Read More <span class="material-symbols-outlined text-sm">east</span></a>
+          </div>
+        </div>
+        <div class="glass-card rounded-3xl overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
+          <div class="relative h-48 overflow-hidden">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform" alt="React Server Components" src="assets/images/blog-2.jpg"/>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] font-label-mono text-primary uppercase mb-2 block">Frontend</span>
+            <h3 class="font-headline-md text-on-surface text-xl mb-4 group-hover:text-primary transition-colors">The Future of React Components</h3>
+            <a class="text-on-surface-variant text-sm flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="#">Read More <span class="material-symbols-outlined text-sm">east</span></a>
+          </div>
+        </div>
+        <div class="glass-card rounded-3xl overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
+          <div class="relative h-48 overflow-hidden">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform" alt="AI Neural Network" src="assets/images/blog-3.jpg"/>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] font-label-mono text-primary uppercase mb-2 block">AI</span>
+            <h3 class="font-headline-md text-on-surface text-xl mb-4 group-hover:text-primary transition-colors">Integrating AI in Developer Workflows</h3>
+            <a class="text-on-surface-variant text-sm flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="#">Read More <span class="material-symbols-outlined text-sm">east</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-section-padding-desktop max-w-container-max mx-auto px-gutter" id="contact">
+      <div class="glass-card rounded-[40px] overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-2">
+          <div class="p-10 md:p-20 bg-primary/10 border-r border-outline-variant/10">
+            <h2 class="font-display-lg text-display-lg text-on-surface mb-8">Let's <span class="text-primary italic">Connect</span></h2>
+            <p class="font-body-lg text-on-surface-variant mb-12">I'm currently open for new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open!</p>
+            <div class="space-y-8">
+              <div class="flex items-center gap-6">
+                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center">
+                  <span class="material-symbols-outlined text-primary">mail</span>
+                </div>
+                <div>
+                  <p class="text-xs font-label-mono text-on-surface-variant uppercase tracking-widest">Email Me</p>
+                  <p class="font-headline-md text-lg">hello@sabrinaislam.com</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-6">
+                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center">
+                  <span class="material-symbols-outlined text-primary">location_on</span>
+                </div>
+                <div>
+                  <p class="text-xs font-label-mono text-on-surface-variant uppercase tracking-widest">Location</p>
+                  <p class="font-headline-md text-lg">San Francisco, CA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="p-10 md:p-20">
+            <form class="space-y-8">
+              <div class="relative group">
+                <input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 focus:ring-0 focus:border-primary transition-all peer placeholder-transparent" id="name" required="" type="text"/>
+                <label class="absolute left-0 top-3 text-on-surface-variant transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-4 peer-[:not(:placeholder-shown)]:text-xs" for="name">Your Name</label>
+              </div>
+              <div class="relative group">
+                <input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 focus:ring-0 focus:border-primary transition-all peer placeholder-transparent" id="email" required="" type="email"/>
+                <label class="absolute left-0 top-3 text-on-surface-variant transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-4 peer-[:not(:placeholder-shown)]:text-xs" for="email">Email Address</label>
+              </div>
+              <div class="relative group">
+                <textarea class="w-full bg-transparent border-0 border-b border-outline-variant py-3 focus:ring-0 focus:border-primary transition-all peer placeholder-transparent resize-none" id="message" required="" rows="4"></textarea>
+                <label class="absolute left-0 top-3 text-on-surface-variant transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-4 peer-[:not(:placeholder-shown)]:text-xs" for="message">Your Message</label>
+              </div>
+              <button class="btn-glow w-full py-4 rounded-xl font-headline-md text-on-primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant/10 py-stack-lg">
+    <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-stack-md">
+      <div class="col-span-1 md:col-span-2">
+        <div class="flex items-center gap-3 mb-6">
+          <img alt="Sabrina Islam Logo" class="h-10 w-10" src="assets/images/logo.png"/>
+          <span class="text-headline-md font-headline-md text-on-surface">Sabrina Islam</span>
+        </div>
+        <p class="text-on-surface-variant max-w-xs mb-8">Building the next generation of web experiences with performance and accessibility at the core.</p>
+        <div class="flex gap-4">
+          <a class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">code</span></a>
+          <a class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">terminal</span></a>
+          <a class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">language</span></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-label-mono text-label-mono uppercase tracking-widest text-primary mb-6">Quick Links</h4>
+        <ul class="space-y-4 font-body-md text-on-surface-variant">
+          <li><a class="hover:text-primary transition-colors" href="#about">About</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#skills">Skills</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#projects">Projects</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#blog">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-mono text-label-mono uppercase tracking-widest text-primary mb-6">Legal</h4>
+        <ul class="space-y-4 font-body-md text-on-surface-variant">
+          <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+        </ul>
+        <button class="mt-8 flex items-center gap-2 text-primary font-label-mono hover:gap-4 transition-all" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+          BACK TO TOP <span class="material-symbols-outlined">arrow_upward</span>
+        </button>
+      </div>
+    </div>
+    <div class="max-w-container-max mx-auto px-gutter mt-20 pt-8 border-t border-outline-variant/10 text-center">
+      <p class="font-label-mono text-label-mono text-on-surface-variant opacity-80">&copy; 2024 Sabrina Islam. Built with precision.</p>
+    </div>
+  </footer>
+
+  <!-- Three.js -->
+  <script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+  <script src="assets/js/three-particles.js"></script>
+
+  <!-- AOS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <!-- Main Script -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
