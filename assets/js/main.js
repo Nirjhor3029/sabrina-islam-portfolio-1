@@ -30,4 +30,28 @@ document.addEventListener('DOMContentLoaded', function () {
       nav.classList.remove('h-16', 'bg-surface/95');
     }
   });
+
+  document.querySelectorAll('nav a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  var themeIcon = document.querySelector('nav button .material-symbols-outlined');
+  if (themeIcon) {
+    var html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light') {
+      html.classList.remove('dark');
+      themeIcon.textContent = 'light_mode';
+    }
+    themeIcon.parentElement.addEventListener('click', function () {
+      var isDark = html.classList.toggle('dark');
+      themeIcon.textContent = isDark ? 'dark_mode' : 'light_mode';
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  }
 });

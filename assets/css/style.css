@@ -4,6 +4,10 @@
   --border-glass: rgba(152, 141, 159, 0.1);
 }
 
+section[id] {
+  scroll-margin-top: 80px;
+}
+
 body {
   background-color: #111417;
   color: #e1e2e7;
