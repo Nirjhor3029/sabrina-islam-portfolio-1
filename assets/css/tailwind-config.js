@@ -61,7 +61,7 @@ tailwind.config = {
         "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
         "body-lg": ["18px", { "lineHeight": "1.6" }],
         "body-md": ["16px", { "lineHeight": "1.5" }],
-        "label-mono": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.1em" }]
+        "label-mono": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.1em" }]
       },
       "spacing": {
         "stack-lg": "64px",
